@@ -12,7 +12,7 @@ Sono inoltre in grado di usare servizi come Cloudflare (WAF/Access/Tunnel/Worker
 
 ## Contattami
 - Email: cairogioele@gmail.com
-- Linkedin: https://in.zexahost.org
+- Linkedin: https://in.zexa.ch
 
 ---
 
